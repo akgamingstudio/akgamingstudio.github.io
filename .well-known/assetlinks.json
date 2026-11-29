@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.jagmohansinghsardar.clickblocks",
+    "sha256_cert_fingerprints": [
+      "ED:F6:B9:E6:3C:7F:5E:A8:F2:70:7F:DA:EE:78:24:70:60:FE:F8:75:A9:3C:9B:EE:EC:61:54:4D:62:25:4D:B4",
+      "8B:E1:94:40:80:B1:44:81:5F:92:4C:A4:EE:BE:48:08:14:09:AD:45:40:11:84:8E:4A:C7:4C:C4:A4:93:AC:25"
+    ]
+  }
+}]
