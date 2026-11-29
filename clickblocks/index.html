@@ -2,14 +2,27 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Click Blocks - Free Block Puzzle Game</title>
-<meta name="description" content="Click Blocks - free block puzzle game by AK Gaming. Clear lines, build combos and beat players from around the world.">
-<meta property="og:title" content="Click Blocks - Free Block Puzzle Game">
-<meta property="og:description" content="Clear lines, build combos and beat players from around the world. Free on Google Play.">
+<meta name="description" content="Click Blocks - free block puzzle game by AK Gaming. Clear lines, build combos and beat your friends.">
+<meta property="og:title" content="Click Blocks - Play with me!">
+<meta property="og:description" content="Free block puzzle game. Join my room or beat my score!">
 <meta property="og:type" content="website">
-<meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks&referrer=utm_source%3Dshortlink">
-<link rel="canonical" href="https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks&referrer=utm_source%3Dshortlink">
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#0e1c8a;color:#fff;text-align:center}a{color:#ffd56a;font-weight:700}</style>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#0e1c8a;color:#fff;text-align:center;padding:16px;box-sizing:border-box}a{color:#ffd56a;font-weight:700}.code{font:700 40px/1 system-ui;letter-spacing:.25em;color:#ffd56a;margin:10px 0}p{opacity:.9;line-height:1.5}</style>
 </head><body>
-<div><h1>Click Blocks</h1><p>Opening Google Play...</p><p><a href="https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks&referrer=utm_source%3Dshortlink">Tap here if it doesn't open</a></p></div>
-<script>location.replace("https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks&referrer=utm_source%3Dshortlink");</script>
+<div><h1>Click Blocks</h1><div id="c" class="code" hidden></div><p id="t">Opening Google Play...</p><p><a id="a" href="https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks">Tap here if it doesn't open</a></p></div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), k=q.get('c')?'c':q.get('r')?'r':'';
+  var c=k?String(q.get(k)).toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6):'';
+  if(c.length<5){c='';k='';}
+  var ref=c?(k+'='+c+'&utm_source=friendlink'):'utm_source=shortlink';
+  var play='https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks&referrer='+encodeURIComponent(ref);
+  document.getElementById('a').href=play;
+  if(c){var e=document.getElementById('c');e.textContent=c;e.hidden=false;
+    document.getElementById('t').textContent=(k==='r'?'Room code':'Challenge code')+': open Click Blocks, tap Play with Friends and enter this code.';}
+  if(c&&/Android/i.test(navigator.userAgent)){
+    location.href='intent://akgamingstudio.github.io/clickblocks/?'+k+'='+c+'#Intent;scheme=https;package=com.jagmohansinghsardar.clickblocks;S.browser_fallback_url='+encodeURIComponent(play)+';end';
+  } else location.replace(play);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.jagmohansinghsardar.clickblocks"></noscript>
 </body></html>
